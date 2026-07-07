@@ -1,24 +1,25 @@
-// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
-package backend.src.main.java;
-
 import java.sql.Connection;
 import java.sql.DriverManager;
-import java.sql.SQLException;
 
 public class DBConnection {
-   private static final String URL = "jdbc:mysql://localhost:3307/clinic_data.sql";
-   private static final String USER = "root";
-   private static final String PASSWORD = " ";
 
-   public DBConnection() {
-   }
+    // 1. Railway ke Variables tab se 'MYSQL_URL' ka poora link yahan paste karein (XXXXX ki jagah apna port number)
+    private static final String URL = "mysql://root:lXTHzxRdxeminUBhdFctvobHBmMRtDke@mysql.railway.internal:3306/railway"; 
 
-   public static Connection getConnection() throws SQLException {
-      try {
-         Class.forName("com.mysql.cj.jdbc.Driver");
-         return DriverManager.getConnection(URL, USER, PASSWORD);
-      } catch (ClassNotFoundException var1) {
-         throw new SQLException("MySQL Driver not found!", var1);
-      }
-   }
+    // 2. Railway ke 'MYSQLUSER' ki value (jo root hai)
+    private static final String USER = "root"; 
+
+    // 3. Railway ke 'MYSQLPASSWORD' ka lamba sa code yahan paste karein
+    private static final String PASSWORD = "lXTHzxRdxeminUBhdFctvobHBmMRtDke"; 
+
+    public static Connection getConnection() {
+        Connection conn = null;
+        try {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            conn = DriverManager.getConnection(URL, USER, PASSWORD);
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        return conn;
+    }
 }
