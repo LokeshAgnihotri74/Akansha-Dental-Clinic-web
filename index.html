@@ -30,35 +30,20 @@
     <link href="css/style.css" rel="stylesheet">
 </head>
 
-<body>
+<body style="width: 100%; overflow-x: hidden;">
     <!-- Topbar Start -->
     <div class="container-fluid py-2 border-bottom d-none d-lg-block">
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-lg-start mb-2 mb-lg-0">
                     <div class="d-inline-flex align-items-center">
-                        <a class="text-decoration-none text-body pe-3" href=""><i class="bi bi-telephone me-2"></i>+91 9399354201</a>
+                        <a class="text-decoration-none text-body pe-3" href="tel:+919399354201"><i class="bi bi-telephone me-2"></i>+91 9399354201</a>
                         <span class="text-body">|</span>
-                        <a class="text-decoration-none text-body px-3" href=""><i class="bi bi-envelope me-2"></i>drakansha@clinic.com</a>
+                        <a class="text-decoration-none text-body px-3" href="mailto:drakansha@clinic.com"><i class="bi bi-envelope me-2"></i>drakansha@clinic.com</a>
                     </div>
                 </div>
                 <div class="col-md-6 text-center text-lg-end">
                     <div class="d-inline-flex align-items-center">
-                        <!-- <a class="text-body px-2" href="">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a class="text-body ps-2" href="">
-                            <i class="fab fa-youtube"></i>
-                        </a> -->
                     </div>
                 </div>
             </div>
@@ -72,11 +57,11 @@
         <div class="container">
             <nav class="navbar navbar-expand-lg bg-white navbar-light py-3 py-lg-0">
                 <a href="index.html" class="navbar-brand">
-                    <h1 class="m-0 text-uppercase text-primary"><i class="fa fa-clinic-medical me-2"></i>Dr. Akansha Dental Clinic</h1>
+                    <h1 class="m-0 text-uppercase text-primary" style="font-size: calc(1.1rem + 0.8vw);"><i class="fa fa-clinic-medical me-2"></i>Dr. Akansha Dental Clinic</h1>
                 </a>
-                <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                     <span class="navbar-toggler-icon"></span>
-                </button> -->
+                </button>
                 <div class="collapse navbar-collapse" id="navbarCollapse">
                     <div class="navbar-nav ms-auto py-0">
                         <a href="index.html" class="nav-item nav-link active">Home</a>
@@ -85,8 +70,6 @@
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                             <div class="dropdown-menu m-0">
-                                <!-- <a href="blog.html" class="dropdown-item">Blog Grid</a> -->
-                                
                                 <a href="testimonial.html" class="dropdown-item">Testimonial</a>
                                 <a href="appointment.html" class="dropdown-item">Appointment</a>
                                 <a href="search.html" class="dropdown-item">Search</a>
@@ -101,36 +84,103 @@
     <!-- Navbar End -->
 
 
-    <!-- Hero Start -->
-    <div class="container-fluid bg-primary py-5 mb-5 hero-header">
-        <div class="container py-5">
-            <div class="row justify-content-start">
-                <div class="col-lg-8 text-center text-lg-start">
-                    <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5" style="border-color: rgba(256, 256, 256, .3) !important;">WELCOME TO AKANSHA CLINIC</h5>
-                    <h1 class="display-1 text-white mb-md-4">Caring for Smiles, Creating Confidence.</h1>
-                    <div class="pt-2">
-                        <a href="appointment.html" class="btn btn-outline-light rounded-pill py-md-3 px-md-5 mx-2">Appointment</a>
+   <!-- Hero Start -->
+    <div class="container-fluid bg-light py-5 d-flex align-items-center justify-content-center" style="width: 100%; min-height: 85vh; overflow: hidden;">
+        <div class="container py-2">
+            <div class="row align-items-center g-4">
+                
+                <!-- Left Column: Short Catchy Intro -->
+                <div class="col-lg-4 text-center text-lg-start px-4 order-2 order-lg-1">
+                    <h5 class="d-inline-block text-primary text-uppercase border-bottom border-3 mb-3">Welcome to Our Clinic</h5>
+                    <h1 class="display-6 fw-bold text-dark mb-3" style="line-height: 1.3; font-size: calc(1.5rem + 1vw);">
+                        Modern Dentistry With Gentle Care
+                    </h1>
+                    <p class="text-muted mb-0" style="font-size: 15px;">
+                        We combine advanced technology with a warm touch to give you a comfortable and stress-free dental experience.
+                    </p>
+                </div>
+
+                <!-- Center Column: Main Spiral Animation -->
+                <div class="col-lg-4 d-flex justify-content-center order-1 order-lg-2 my-4 my-lg-0">
+                    <div class="spiral-wrapper position-relative d-flex align-items-center justify-content-center">
+                        
+                        <!-- Outer Rotating Spiral Text -->
+                        <div class="outer-spiral-text">
+                            <svg viewBox="0 0 400 400" width="100%" height="100%">
+                                <path id="textPath" d="M 200, 200 m -160, 0 a 160,160 0 1,1 320,0 a 160,160 0 1,1 -320,0" fill="transparent" />
+                                <text fill="#06A3DA" font-size="24" font-weight="700" letter-spacing="7">
+                                    <textPath href="#textPath" startOffset="0%">
+                                        WELCOME TO DR. AKANSHA DENTAL CLINIC • WELCOME TO DR. AKANSHA DENTAL CLINIC •
+                                    </textPath>
+                                </text>
+                            </svg>
+                        </div>
+
+                        <!-- Central Teeth Badge Button -->
+                        <a href="#appointment-section" class="center-teeth-badge text-decoration-none shadow-lg">
+                            <i class="fa fa-tooth mb-2"></i>
+                            <span class="badge-title">BOOK</span>
+                            <span class="badge-sub">APPOINTMENT</span>
+                        </a>
+                        
                     </div>
                 </div>
+
+                <!-- Right Column: Quick Features / Stats Boxes -->
+                <div class="col-lg-4 d-flex flex-column gap-3 px-4 order-3 order-lg-3">
+                    
+                    <!-- Feature Box 1 -->
+                    <div class="bg-white p-3 rounded shadow-sm d-flex align-items-center border-start border-primary border-4" style="transition: transform 0.3s;">
+                        <div class="btn-square bg-light rounded-circle text-primary me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; min-width: 50px;">
+                            <i class="fa fa-award fa-lg"></i>
+                        </div>
+                        <div class="text-start">
+                            <h6 class="mb-1 fw-bold text-dark">3+ Years Experience</h6>
+                            <small class="text-muted d-block">Trusted and expert clinical care.</small>
+                        </div>
+                    </div>
+
+                    <!-- Feature Box 2 -->
+                    <div class="bg-white p-3 rounded shadow-sm d-flex align-items-center border-start border-info border-4" style="transition: transform 0.3s;">
+                        <div class="btn-square bg-light rounded-circle text-info me-3 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; min-width: 50px;">
+                            <i class="fa fa-headset fa-lg"></i>
+                        </div>
+                        <div class="text-start">
+                            <h6 class="mb-1 fw-bold text-dark">24/7 Availability</h6>
+                            <small class="text-muted d-block">Always ready for emergency dental needs.</small>
+                        </div>
+                    </div>
+
+                </div>
+
             </div>
+
+            <!-- Bottom Subheading Text -->
+            <div class="row mt-5 order-4">
+                <div class="col-12 text-center">
+                    <h7 class="text-dark font-weight-normal px-2" style="font-size: calc(1.1rem + 0.3vw); letter-spacing: 0.5px;">
+                        Caring for Smiles, Creating Confidence.
+                    </h5>
+                </div>
+            </div>
+
         </div>
     </div>
     <!-- Hero End -->
-
 
     <!-- About Start -->
     <div class="container-fluid py-5">
         <div class="container">
             <div class="row gx-5">
-                <div class="col-lg-5 mb-5 mb-lg-0" style="max-height: 600px;" margin-bottom="30px">
+                <div class="col-lg-5 mb-5 mb-lg-0" style="min-height: 350px;">
                     <div class="position-relative h-100">
-                        <img class="position-absolute w-120 h-100 rounded" src="clinic.jpg" style="object-fit: cover;" mix-blend-mode="multiply">
+                        <img class="img-fluid w-100 h-100 rounded shadow-sm" src="clinic.jpg" style="object-fit: cover;">
                     </div>
                 </div>
                 <div class="col-lg-7">
                     <div class="mb-4">
                         <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">About Us</h5>
-                        <h1 class="display-4">Trusted Dental Care for You and Your Loved Ones.</h1>
+                        <h1 class="display-4" style="font-size: calc(1.8rem + 1.2vw);">Trusted Dental Care for You and Your Loved Ones.</h1>
                     </div>
                     <p>Dr. Akansha's Dental Clinic delivers expert oral care with three years of hands-on experience, advanced modern equipment, and round-the-clock availability—ensuring reliable, comfortable, and patient-focused treatment you can trust at any time.</p>
                     <div class="row g-3 pt-3">
@@ -164,243 +214,86 @@
         </div>
     </div>
     <!-- About End -->
-    
-
-    <!-- Services Start -->
-    <div class="container">
-    <div class="row g-5"> <!-- This row container is what makes things sit side-by-side -->
-        
-        <!-- Box 1 -->
-        <div class="col-lg-4 col-md-6">
-            <div class="service-item">
-                <div class="service-icon"><i class="fa fa-user-md"></i></div>
-                <h4>Emergency Care</h4>
-                <p>Expert dental care available round the clock.</p>
-                <a href="#" class="btn btn-primary"><i class="bi bi-arrow-right"></i></a>
-            </div>
-        </div>
-
-        <!-- Box 2 -->
-        <div class="col-lg-4 col-md-6">
-            <div class="service-item">
-                <div class="service-icon"><i class="fa fa-stethoscope"></i></div>
-                <h4>Outdoor Checkup</h4>
-                <p>Reliable checkups with quality care and comfort.</p>
-                <a href="#" class="btn btn-primary"><i class="bi bi-arrow-right"></i></a>
-            </div>
-        </div>
-
-        <!-- Box 3 -->
-        <div class="col-lg-4 col-md-6">
-            <div class="service-item">
-                <div class="service-icon"><i class="fa fa-pills"></i></div>
-                <h4>Medicine</h4>
-                <p>Essential medicines with quality assurance.</p>
-                <a href="#" class="btn btn-primary"><i class="bi bi-arrow-right"></i></a>
-            </div>
-        </div>
-
-    </div>
-</div>
-    <!-- Services End -->
 
 
     <!-- Appointment Start -->
-  <!-- Appointment Start -->
-<div class="container-fluid py-5" style="position: relative; background-color: #13C5DD;">
-    <!-- Flower Rain Container for Appointment Section -->
-    <div id="appointmentFlowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
+    <div id="appointment-section" class="container-fluid py-5" style="position: relative; background-color: #13C5DD; width: 100%;">
+        <!-- Flower Rain Container for Appointment Section -->
+        <div id="appointmentFlowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
 
-    <div class="container text-white py-5">
-        <div class="row gx-5">
-            <div class="col-lg-6 mb-5 mb-lg-0 text-start">
-                <h4 class="d-inline-block text-white text-uppercase border-bottom border-5 mb-4" style="border-color: rgba(255,255,255,0.4) !important;">Appointment</h4>
-                <h1 class="display-4 text-white mb-4">Make An Appointment</h1>
-                <p class="mb-4" style="font-size: 16px; font-weight: 300;">Your smile is one of your greatest assets, and protecting it shouldn't feel like a chore. We combine advanced, gentle dental techniques with a warm, personalized touch to safeguard your oral health and elevate your confidence. From routine preventive cleanings to transformative cosmetic care, our dedicated team ensures every visit is completely comfortable, highly effective, and entirely stress-free. Discover a modern approach to dentistry where your peace of mind is just as important as your treatment. Let us help you achieve and maintain a vibrant, healthy smile that you'll be proud to share with the world for life.</p>
-            </div>
-            
-            <!-- Right Column Form Wrapper -->
-            <div class="col-lg-6">
-                <div class="bg-white text-center rounded p-5" id="appointmentCard" style="box-shadow: 0px 10px 30px rgba(0,0,0,0.1); min-height: 480px; display: flex; flex-direction: column; justify-content: center; transition: all 0.5s ease;">
-                    
-                    <!-- Form Input Fields (Visible by Default) -->
-                    <div id="appointmentFormView">
-                        <h1 class="mb-4 text-dark fw-bold" style="font-size: 2.5rem;">Book An Appointment</h1>
-                        <form id="bookingForm" onsubmit="handleAppointmentSubmit(event)">
-                            <div class="row g-3">
-                                <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="First Name" style="height: 55px;" required>
+        <div class="container text-white py-5">
+            <div class="row gx-5">
+                <div class="col-lg-6 mb-5 mb-lg-0 text-start">
+                    <h4 class="d-inline-block text-white text-uppercase border-bottom border-5 mb-4" style="border-color: rgba(255,255,255,0.4) !important;">Appointment</h4>
+                    <h1 class="text-white mb-4" style="font-size: calc(1.8rem + 1.2vw);">Make An Appointment</h1>
+                    <p class="mb-4" style="font-size: 16px; font-weight: 300; line-height: 1.6;">Your smile is one of your greatest assets, and protecting it shouldn't feel like a chore. We combine advanced, gentle dental techniques with a warm, personalized touch to safeguard your oral health and elevate your confidence. From routine preventive cleanings to transformative cosmetic care, our dedicated team ensures every visit is completely comfortable, highly effective, and entirely stress-free.</p>
+                </div>
+                
+                <!-- Right Column Form Wrapper -->
+                <div class="col-lg-6">
+                    <div class="bg-white text-center rounded p-4 p-sm-5" id="appointmentCard" style="box-shadow: 0px 10px 30px rgba(0,0,0,0.1); min-height: 480px; display: flex; flex-direction: column; justify-content: center; transition: all 0.5s ease;">
+                        
+                        <!-- Form Input Fields (Visible by Default) -->
+                        <div id="appointmentFormView">
+                            <h2 class="mb-4 text-dark fw-bold" style="font-size: calc(1.4rem + 0.6vw);">Book An Appointment</h2>
+                            <form id="bookingForm" onsubmit="handleAppointmentSubmit(event)">
+                                <div class="row g-3">
+                                    <div class="col-12 col-sm-6">
+                                        <input type="text" class="form-control bg-light border-0" placeholder="First Name" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="text" class="form-control bg-light border-0" placeholder="Last Name" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="tel" class="form-control bg-light border-0" placeholder="Your Phone" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="email" class="form-control bg-light border-0" placeholder="Your Email" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="text" class="form-control bg-light border-0" placeholder="Date" onfocus="(this.type='date')" onblur="(this.type='text')" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <select class="form-select bg-light border-0" style="height: 50px;" required>
+                                            <option selected disabled value="">Choose Checkup Type</option>
+                                            <option value="1">Dental Checkup</option>
+                                            <option value="2">Teeth Whitening</option>
+                                            <option value="3">Root Canal Therapy</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <input type="text" class="form-control bg-light border-0" placeholder="Time" onfocus="(this.type='time')" onblur="(this.type='text')" style="height: 50px;" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <select class="form-select bg-light border-0" style="height: 50px;">
+                                            <option selected disabled value="">How did you hear about us?</option>
+                                            <option value="1">Google</option>
+                                            <option value="2">Social Media</option>
+                                            <option value="3">Friend/Family</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-primary w-100 py-3" type="submit" style="background-color: #06A3DA; border: none; font-weight: 600; font-size: 16px;">Make An Appointment</button>
+                                    </div>
                                 </div>
-                                <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Last Name" style="height: 55px;" required>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <input type="tel" class="form-control bg-light border-0" placeholder="Your Phone" style="height: 55px;" required>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <input type="email" class="form-control bg-light border-0" placeholder="Your Email" style="height: 55px;" required>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Date" onfocus="(this.type='date')" onblur="(this.type='text')" style="height: 55px;" required>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <select class="form-select bg-light border-0" style="height: 55px;" required>
-                                        <option selected disabled value="">Choose Checkup Type</option>
-                                        <option value="1">Dental Checkup</option>
-                                        <option value="2">Teeth Whitening</option>
-                                        <option value="3">Root Canal Therapy</option>
-                                    </select>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Time" onfocus="(this.type='time')" onblur="(this.type='text')" style="height: 55px;" required>
-                                </div>
-                                <div class="col-12 col-sm-6">
-                                    <select class="form-select bg-light border-0" style="height: 55px;">
-                                        <option selected disabled value="">How did you hear about us?</option>
-                                        <option value="1">Google</option>
-                                        <option value="2">Social Media</option>
-                                        <option value="3">Friend/Family</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <button class="btn btn-primary w-100 py-3" type="submit" style="background-color: #06A3DA; border: none; font-weight: 600; font-size: 16px;">Make An Appointment</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-
-                    <!-- Welcome Success Message View (Hidden by Default) -->
-                    <div id="appointmentWelcomeView" class="d-none appointment-pull-up text-center">
-                        <div class="mb-4">
-                            <i class="fa fa-check-circle text-success" style="font-size: 70px;"></i>
+                            </form>
                         </div>
-                        <h2 class="text-dark fw-bold mb-3" style="font-size: 2.2rem;">Welcome to Dr. Akansha Dental Clinic!</h2>
-                        <p class="text-muted px-3" style="font-size: 16px;">Your appointment has been successfully booked. Our team will contact you shortly to confirm your timings. Thank you for trusting us with your smile!</p>
-                    </div>
 
+                        <!-- Welcome Success Message View -->
+                        <div id="appointmentWelcomeView" class="d-none appointment-pull-up text-center">
+                            <div class="mb-4">
+                                <i class="fa fa-check-circle text-success" style="font-size: 60px;"></i>
+                            </div>
+                            <h3 class="text-dark fw-bold mb-3" style="font-size: calc(1.2rem + 0.5vw);">Welcome to Dr. Akansha Dental Clinic!</h3>
+                            <p class="text-muted px-2" style="font-size: 15px;">Your appointment has been successfully booked. Our team will contact you shortly to confirm your timings. Thank you for trusting us with your smile!</p>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
-<!-- Appointment End -->
-
-<!-- Custom CSS for Form Animation & Falling Flowers -->
-<style>
-.appointment-pull-up {
-    animation: appPullUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-}
-@keyframes appPullUp {
-    0% { opacity: 0; transform: translateY(40px) scale(0.9); }
-    100% { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes appFlowerFall {
-    0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(600px) rotate(360deg); opacity: 0; }
-}
-</style>
-
-<!-- JavaScript Logic for Success Message and Flower Shower -->
-<script>
-function handleAppointmentSubmit(event) {
-    event.preventDefault(); // Page reload hone se rokne ke liye
-    
-    // Inputs ko hide karke welcome message show karein
-    document.getElementById('appointmentFormView').classList.add('d-none');
-    document.getElementById('appointmentWelcomeView').classList.remove('d-none');
-    
-    // Flower shower trigger karein
-    triggerAppointmentFlowerRain();
-}
-
-function triggerAppointmentFlowerRain() {
-    const container = document.getElementById('appointmentFlowerContainer');
-    const flowers = ['🌸', '🌸', '✨', '💮', '🌹', '🦷']; // Kuch dental clinic themes ke liye special elements bhi add kiye hain
-    
-    for (let i = 0; i < 50; i++) {
-        let flower = document.createElement('div');
-        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
-        flower.style.position = 'absolute';
-        flower.style.left = Math.random() * 100 + '%';
-        flower.style.top = '-20px';
-        flower.style.fontSize = (Math.random() * 15 + 15) + 'px'; // Varied sizes
-        flower.style.animation = `appFlowerFall ${Math.random() * 3 + 2}s linear forwards`;
-        
-        container.appendChild(flower);
-        
-        // Use ke baad element memory se delete karne ke liye
-        setTimeout(() => {
-            flower.remove();
-        }, 5000);
-    }
-}
-</script>
-<!-- Appointment End -->
     <!-- Appointment End -->
-
-
-    <!-- Team Start -->
-    
-    <!-- Team End -->
-
-
-    <!-- Search Start -->
-   
-    <!-- Search End -->
-
-
-    <!-- Testimonial Start -->
-    <!-- <div class="container-fluid py-5">
-        <div class="container">
-            <div class="text-center mx-auto mb-5" style="max-width: 500px;">
-                <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">Testimonial</h5>
-                <h1 class="display-4">Patients Say About Our Services</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle mx-auto" src="img/testimonial-1.jpg" alt="">
-                                <div class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle" style="width: 60px; height: 60px;">
-                                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                                </div>
-                            </div>
-                            <p class="fs-4 fw-normal">Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat. Erat dolor rebum sit ipsum.</p>
-                            <hr class="w-25 mx-auto">
-                            <h3>Patient Name</h3>
-                            <h6 class="fw-normal text-primary mb-3">Profession</h6>
-                        </div>
-                        <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle mx-auto" src="img/testimonial-2.jpg" alt="">
-                                <div class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle" style="width: 60px; height: 60px;">
-                                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                                </div> 
-                             </div>
-                            <p class="fs-4 fw-normal">Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat. Erat dolor rebum sit ipsum.</p>
-                            <hr class="w-25 mx-auto">
-                            <h3>Patient Name</h3>
-                            <h6 class="fw-normal text-primary mb-3">Profession</h6>
-                        </div> 
-                         <div class="testimonial-item text-center">
-                            <div class="position-relative mb-5">
-                                <img class="img-fluid rounded-circle mx-auto" src="img/testimonial-3.jpg" alt="">
-                                <div class="position-absolute top-100 start-50 translate-middle d-flex align-items-center justify-content-center bg-white rounded-circle" style="width: 60px; height: 60px;">
-                                    <i class="fa fa-quote-left fa-2x text-primary"></i>
-                                </div>
-                            </div>
-                            <p class="fs-4 fw-normal">Exceptional care and attention to detail—Dr. Akansha ensures a comfortable experience with advanced treatment methods, making every visit smooth, reliable, and truly reassuring for patients.</p>
-                            <hr class="w-25 mx-auto">
-                            <h3>Patient Name</h3>
-                            <h6 class="fw-normal text-primary mb-3">Profession</h6>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-    <!-- Testimonial End -->
 
 
     <!-- Blog Start -->
@@ -408,14 +301,14 @@ function triggerAppointmentFlowerRain() {
         <div class="container">
             <div class="text-center mx-auto mb-5" style="max-width: 500px;">
                 <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">vlog/Post</h5>
-                <h1 class="display-4">Our Latest Medical vlog/Posts</h1>
+                <h1 class="display-4" style="font-size: calc(1.8rem + 1.2vw);">Our Latest Medical vlog/Posts</h1>
             </div>
             <div class="row g-5">
                 <div class="col-xl-4 col-lg-6">
-                    <div class="bg-light rounded overflow-hidden">
+                    <div class="bg-light rounded overflow-hidden shadow-sm">
                         <img class="img-fluid w-100" src="img/blog-1.jpg" alt="">
                         <div class="p-4">
-                            <a class="h3 d-block mb-3" href="">Advanced Dental Care with Precision & Comfort</a>
+                            <a class="h3 d-block mb-3 text-decoration-none" href="">Advanced Dental Care with Precision & Comfort</a>
                             <p class="m-0">Experience modern dentistry with expert care, latest technology, and a patient-first approach ensuring healthy, confident smiles every day.</p>
                         </div>
                         <div class="d-flex justify-content-between border-top p-4">
@@ -423,15 +316,14 @@ function triggerAppointmentFlowerRain() {
                                 <img class="rounded-circle me-2" src="img/user.jpg" width="25" height="25" alt="">
                                 <small>Dr.Akansha</small>
                             </div>
-                            
                         </div>
                     </div>
                 </div>
                 <div class="col-xl-4 col-lg-6">
-                    <div class="bg-light rounded overflow-hidden">
+                    <div class="bg-light rounded overflow-hidden shadow-sm">
                         <img class="img-fluid w-100" src="img/blog-2.jpg" alt="">
                         <div class="p-4">
-                            <a class="h3 d-block mb-3" href="">The Importance of Regular Dental Checkups</a>
+                            <a class="h3 d-block mb-3 text-decoration-none" href="">The Importance of Regular Dental Checkups</a>
                             <p class="m-0">Regular dental checkups are essential for maintaining good oral health and preventing potential issues before they become serious.</p>
                         </div>
                         <div class="d-flex justify-content-between border-top p-4">
@@ -439,15 +331,14 @@ function triggerAppointmentFlowerRain() {
                                 <img class="rounded-circle me-2" src="img/user.jpg" width="25" height="25" alt="">
                                 <small>Dr.Akansha</small>
                             </div>
-            
                         </div>
                     </div>
                 </div>
                 <div class="col-xl-4 col-lg-6">
-                    <div class="bg-light rounded overflow-hidden">
+                    <div class="bg-light rounded overflow-hidden shadow-sm">
                         <img class="img-fluid w-100" src="img/blog-3.jpg" alt="">
                         <div class="p-4">
-                            <a class="h3 d-block mb-3" href="">Maintaining Good Oral Health: Tips and Tricks</a>
+                            <a class="h3 d-block mb-3 text-decoration-none" href="">Maintaining Good Oral Health: Tips and Tricks</a>
                             <p class="m-0">Learn effective strategies for maintaining good oral health, including proper brushing and flossing techniques, dietary considerations, and the importance of regular dental visits.</p>
                         </div>
                         <div class="d-flex justify-content-between border-top p-4">
@@ -455,10 +346,6 @@ function triggerAppointmentFlowerRain() {
                                 <img class="rounded-circle me-2" src="img/user.jpg" width="25" height="25" alt="">
                                 <small>Dr.Akansha</small>
                             </div>
-                            <!-- <div class="d-flex align-items-center">
-                                <small class="ms-3"><i class="far fa-eye text-primary me-1"></i>12345</small>
-                                <small class="ms-3"><i class="far fa-comment text-primary me-1"></i>123</small>
-                            </div> -->
                         </div>
                     </div>
                 </div>
@@ -468,190 +355,216 @@ function triggerAppointmentFlowerRain() {
     <!-- Blog End -->
     
 
-  <!-- Footer Start -->
-<div class="container-fluid bg-dark text-light mt-5 py-5" style="position: relative;">
-    <!-- Flower Rain Container Boundary -->
-    <div id="flowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light mt-5 py-5" style="position: relative;">
+        <!-- Flower Rain Container Boundary -->
+        <div id="flowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
 
-    <div class="container py-5">
-        <div class="row g-5">
-            
-            <!-- Left Column: Get In Touch (6 Columns Wide) -->
-            <div class="col-lg-6 col-md-12 text-start">
-                <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Get In Touch</h4>
-                <p class="mb-4 text-white" style="max-width: 600px;">Connect with us for reliable dental services, expert consultation, and a seamless patient experience you can trust.</p>
+        <div class="container py-5">
+            <div class="row g-5">
                 
-                <!-- Row for Phone and Email -->
-                <div class="row g-3 mb-4">
-                    <div class="col-sm-6 d-flex align-items-center">
-                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; background-color: #06A3DA !important;">
-                            <i class="fa fa-phone-alt text-white"></i>
+                <!-- Left Column: Get In Touch -->
+                <div class="col-lg-6 col-md-12 text-start">
+                    <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Get In Touch</h4>
+                    <p class="mb-4 text-white" style="max-width: 600px;">Connect with us for reliable dental services, expert consultation, and a seamless patient experience you can trust.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6 d-flex align-items-center">
+                            <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                                <i class="fa fa-phone-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-white mb-0">Call Us</h6>
+                                <small>+91 9399354201</small>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 d-flex align-items-center">
+                            <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                                <i class="fa fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-white mb-0">Email Us</h6>
+                                <small>akansha@example.com</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4 pb-2">
+                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                            <i class="fa fa-map-marker-alt text-white"></i>
                         </div>
                         <div>
-                            <h6 class="text-white mb-0">Call Us</h6>
-                            <small>+91 9399354201</small>
+                            <h6 class="text-white mb-0">Our Location</h6>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Raj+Business+Park,+RA-5,+Minal+Shopping+St,+Minal+Residency,+Bhopal,+Madhya+Pradesh+462041" target="_blank" class="text-light text-decoration-none">
+                                Raj Business Park, RA-5, Minal Shopping St, Minal Residency, Bhopal, Madhya Pradesh 462041
+                            </a>
                         </div>
                     </div>
-                    <div class="col-sm-6 d-flex align-items-center">
-                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; background-color: #06A3DA !important;">
-                            <i class="fa fa-envelope text-white"></i>
-                        </div>
-                        <div>
-                            <h6 class="text-white mb-0">Email Us</h6>
-                            <small>akansha@example.com</small>
+
+                    <div class="pt-2">
+                        <h6 class="text-white text-uppercase mb-3">Follow Us</h6>
+                        <div class="d-flex justify-content-start">
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Map / Address Section -->
-                <div class="d-flex align-items-center mb-4 pb-2">
-                    <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
-                        <i class="fa fa-map-marker-alt text-white"></i>
-                    </div>
-                    <div>
-                        <h6 class="text-white mb-0">Our Location</h6>
-                        <small>Raj Business Park, RA-5, Minal Shopping St, Minal Residency, Bhopal, Madhya Pradesh 462041</small>
-                    </div>
-                </div>
-
-                <!-- Follow Us Section (Shifted under location) -->
-                <div class="pt-2">
-                    <h6 class="text-white text-uppercase mb-3">Follow Us</h6>
-                    <div class="d-flex justify-content-start">
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right Column: Ratings & Feedback Side-by-Side (6 Columns Wide) -->
-            <div class="col-lg-6 col-md-12">
-                <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Patient Ratings</h4>
-                
-                <div class="row g-3">
-                    <!-- Rating Sub-Box (Left Side) -->
-                    <div class="col-sm-6">
-                        <div class="rounded p-4 text-center d-flex flex-column justify-content-center align-items-center" id="ratingCard" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px; transition: all 0.4s ease;">
-                            <div id="ratingInputView">
-                                <div class="star-rating mb-2" style="font-size: 24px; cursor: pointer; white-space: nowrap;">
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(1)" onmouseover="hoverStars(1)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(2)" onmouseover="hoverStars(2)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(3)" onmouseover="hoverStars(3)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(4)" onmouseover="hoverStars(4)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(5)" onmouseover="hoverStars(5)" onmouseout="resetStars()"></i>
+                <!-- Right Column: Ratings & Feedback Side-by-Side -->
+                <div class="col-lg-6 col-md-12">
+                    <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Patient Ratings</h4>
+                    
+                    <div class="row g-3">
+                        <!-- Rating Sub-Box -->
+                        <div class="col-sm-6">
+                            <div class="rounded p-4 text-center d-flex flex-column justify-content-center align-items-center" id="ratingCard" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px; transition: all 0.4s ease;">
+                                <div id="ratingInputView">
+                                    <h6 class="text-white mb-3">Rate Our Clinic</h6>
+                                    <div class="star-rating mb-2" style="font-size: 24px; cursor: pointer; white-space: nowrap;">
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(1)" onmouseover="hoverStars(1)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(2)" onmouseover="hoverStars(2)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(3)" onmouseover="hoverStars(3)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(4)" onmouseover="hoverStars(4)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(5)" onmouseover="hoverStars(5)" onmouseout="resetStars()"></i>
+                                    </div>
+                                </div>
+                                <div id="welcomeView" class="d-none dynamic-pull-up">
+                                    <h4 class="text-warning fw-bold mb-2">Thank You!</h4>
+                                    <p class="mb-0 text-white" style="font-size: 13px; font-weight: 300;">We appreciate your wonderful support.</p>
                                 </div>
                             </div>
-                            <div id="welcomeView" class="d-none dynamic-pull-up">
-                                <h4 class="text-warning fw-bold mb-2">Thank You!</h4>
-                                <p class="mb-0 text-white" style="font-size: 13px; font-weight: 300;">We appreciate your wonderful support.</p>
+                        </div>
+
+                        <!-- Feedback Sub-Box -->
+                        <div class="col-sm-6">
+                            <div class="rounded p-3 text-start" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px;" id="feedbackCard">
+                                <div id="feedbackInputView">
+                                    <label class="text-white small mb-1 fw-bold">Share Your Feedback</label>
+                                    <select class="form-select bg-light border-0 mb-2 small" style="height: 40px; font-size: 14px;" id="feedbackOption">
+                                        <option selected disabled value="">How was your visit?</option>
+                                        <option value="excellent">Excellent Treatment</option>
+                                        <option value="good">Very Clean Clinic</option>
+                                        <option value="friendly">Friendly Doctors</option>
+                                        <option value="satisfied">Satisfied with Care</option>
+                                    </select>
+                                    <textarea class="form-control bg-light border-0 small mb-2" rows="2" placeholder="Write any suggestions..." style="font-size: 13px; resize: none;" id="feedbackText"></textarea>
+                                    <button class="btn btn-primary btn-sm w-100" style="background-color: #06A3DA; border: none; height: 35px;" onclick="submitFeedback()">Submit Feedback</button>
+                                </div>
+                                <div id="feedbackSuccessView" class="d-none dynamic-pull-up text-center pt-3">
+                                    <i class="fa fa-heart text-danger mb-2" style="font-size: 30px;"></i>
+                                    <h6 class="text-white fw-bold mb-1">Feedback Saved!</h6>
+                                    <p class="mb-0 text-white-50 small" style="font-size: 11px;">Your insights help us upgrade our clinic layout.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
-
-                    <!-- Feedback Sub-Box (Right Side) -->
-                    <div class="col-sm-6">
-                        <div class="rounded p-3 text-start" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px;">
-                            <label class="text-white small mb-1 fw-bold">Share Your Feedback</label>
-                            <select class="form-select bg-light border-0 mb-2 small" style="height: 40px; font-size: 14px;" id="feedbackOption">
-                                <option selected disabled value="">How was your visit?</option>
-                                <option value="excellent">Excellent Treatment</option>
-                                <option value="good">Very Clean Clinic</option>
-                                <option value="friendly">Friendly Doctors</option>
-                                <option value="satisfied">Satisfied with Care</option>
-                            </select>
-                            <textarea class="form-control bg-light border-0 small mb-2" rows="2" placeholder="Write any suggestions..." style="font-size: 13px; resize: none;" id="feedbackText"></textarea>
-                            <button class="btn btn-primary btn-sm w-100" style="background-color: #06A3DA; border: none; height: 35px;" onclick="submitFeedback()">Submit Feedback</button>
-                        </div>
-                    </div>
                 </div>
-            </div>
 
+            </div>
         </div>
     </div>
-</div>
-<!-- Footer End -->
+    <!-- Footer End -->
 
-<!-- Custom CSS Animations -->
-<style>
-.dynamic-pull-up {
-    animation: pullUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-}
-@keyframes pullUp {
-    0% { opacity: 0; transform: translateY(30px) scale(0.9); }
-    100% { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes flowerFall {
-    0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(450px) rotate(360deg); opacity: 0; }
-}
-</style>
-
-<!-- JavaScript Logic -->
-<script>
-let totalStars = document.querySelectorAll('.star-icon');
-let isRated = false;
-
-function hoverStars(index) {
-    if (isRated) return;
-    for (let i = 0; i < index; i++) {
-        totalStars[i].classList.remove('far', 'text-white');
-        totalStars[i].classList.add('fas', 'text-warning');
-    }
-}
-
-function resetStars() {
-    if (isRated) return;
-    totalStars.forEach(star => {
-        star.classList.remove('fas', 'text-warning');
-        star.classList.add('far', 'text-white');
-    });
-}
-
-function submitUserRating(stars) {
-    isRated = true;
-    for (let i = 0; i < stars; i++) {
-        totalStars[i].classList.remove('far', 'text-white');
-        totalStars[i].classList.add('fas', 'text-warning');
-    }
-    setTimeout(() => {
-        document.getElementById('ratingInputView').classList.add('d-none');
-        document.getElementById('welcomeView').classList.remove('d-none');
-        triggerFlowerRain();
-    }, 200);
-}
-
-function submitFeedback() {
-    let option = document.getElementById('feedbackOption').value;
-    if(!option) {
-        alert("Kripya ek option select karein!");
-        return;
-    }
-    alert("Thank you for your valuable feedback! ✨");
-    document.getElementById('feedbackOption').value = "";
-    document.getElementById('feedbackText').value = "";
-}
-
-function triggerFlowerRain() {
-    const container = document.getElementById('flowerContainer');
-    const flowers = ['🌸', '🌸', '✨', '💮', '🌹'];
-    for (let i = 0; i < 45; i++) {
-        let flower = document.createElement('div');
-        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
-        flower.style.position = 'absolute';
-        flower.style.left = Math.random() * 100 + '%';
-        flower.style.top = '-20px';
-        flower.style.fontSize = (Math.random() * 12 + 14) + 'px';
-        flower.style.animation = `flowerFall ${Math.random() * 2.5 + 2}s linear forwards`;
-        container.appendChild(flower);
-        setTimeout(() => flower.remove(), 4500);
-    }
-}
-</script>
 
     <!-- Back to Top -->
     <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- Custom CSS Configurations (Spiral layout + Phone optimization) -->
+    <style>
+    /* Spiral Main Elements Engine */
+    /* Spiral Main Elements Engine (Bigger Dimensions) */
+    .spiral-wrapper {
+        width: 420px;
+        height: 420px;
+        max-width: 90vw;
+        max-height: 90vw;
+    }
+    
+    /* Rotation speed slowed down from 22s to 35s for a rich look */
+    .outer-spiral-text {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        animation: spinSpiral 35s linear infinite;
+    }
+    
+    @keyframes spinSpiral {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+    
+    /* Central Teeth Badge Button (Size increased from 145px to 190px) */
+    .center-teeth-badge {
+        position: relative;
+        width: 190px;
+        height: 190px;
+        background-color: #06A3DA;
+        color: #ffffff !important;
+        border-radius: 50%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 10;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        border: 5px solid #ffffff;
+        padding: 15px;
+    }
+    
+    /* Bigger Icon & Text inside badge */
+    .center-teeth-badge i {
+        font-size: 48px;
+    }
+    .center-teeth-badge .badge-title {
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        line-height: 1.2;
+    }
+    .center-teeth-badge .badge-sub {
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        opacity: 0.95;
+    }
+    .center-teeth-badge:hover {
+        transform: scale(1.06);
+        background-color: #13C5DD;
+        box-shadow: 0px 20px 35px rgba(19, 197, 221, 0.45) !important;
+    }
+
+    /* Mobile / Small Screens Responsiveness Tweak */
+    @media (max-width: 480px) {
+        .spiral-wrapper {
+            width: 310px;
+            height: 310px;
+        }
+        .center-teeth-badge {
+            width: 140px;
+            height: 140px;
+            border-width: 4px;
+        }
+        .center-teeth-badge i {
+            font-size: 34px;
+        }
+        .center-teeth-badge .badge-title {
+            font-size: 13px;
+        }
+        .center-teeth-badge .badge-sub {
+            font-size: 10px;
+        }
+        /* Automatically scales text size down on mobile SVG to prevent crowding */
+        .outer-spiral-text text {
+            font-size: 26px;
+            letter-spacing: 6px;
+        }
+    }
+    </style>
 
 
     <!-- JavaScript Libraries -->
@@ -666,6 +579,102 @@ function triggerFlowerRain() {
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+
+
+    <!-- JavaScript Custom Programmed Logic -->
+    <script>
+    // Global Elements Listeners
+    let totalStars = document.querySelectorAll('.star-icon');
+    let isRated = false;
+
+    function hoverStars(index) {
+        if (isRated) return;
+        for (let i = 0; i < totalStars.length; i++) {
+            if (i < index) {
+                totalStars[i].classList.remove('far', 'text-white');
+                totalStars[i].classList.add('fas', 'text-warning');
+            } else {
+                totalStars[i].classList.remove('fas', 'text-warning');
+                totalStars[i].classList.add('far', 'text-white');
+            }
+        }
+    }
+
+    function resetStars() {
+        if (isRated) return;
+        totalStars.forEach(star => {
+            star.classList.remove('fas', 'text-warning');
+            star.classList.add('far', 'text-white');
+        });
+    }
+
+    function submitUserRating(stars) {
+        isRated = true;
+        for (let i = 0; i < stars; i++) {
+            totalStars[i].classList.remove('far', 'text-white');
+            totalStars[i].classList.add('fas', 'text-warning');
+        }
+        setTimeout(() => {
+            document.getElementById('ratingInputView').classList.add('d-none');
+            document.getElementById('welcomeView').classList.remove('d-none');
+            triggerFlowerRain();
+        }, 200);
+    }
+
+    function submitFeedback() {
+        let option = document.getElementById('feedbackOption').value;
+        if(!option) {
+            alert("Kripya ek option select karein!");
+            return;
+        }
+        document.getElementById('feedbackInputView').classList.add('d-none');
+        document.getElementById('feedbackSuccessView').classList.remove('d-none');
+        triggerFlowerRain();
+        
+        document.getElementById('feedbackOption').value = "";
+        document.getElementById('feedbackText').value = "";
+    }
+
+    function handleAppointmentSubmit(event) {
+        event.preventDefault();
+        document.getElementById('appointmentFormView').classList.add('d-none');
+        document.getElementById('appointmentWelcomeView').classList.remove('d-none');
+        triggerAppointmentFlowerRain();
+    }
+
+    // Flower Particles Generators
+    function triggerFlowerRain() {
+        const container = document.getElementById('flowerContainer');
+        const flowers = ['🌸', '🌸', '✨', '💮', '🌹'];
+        for (let i = 0; i < 45; i++) {
+            let flower = document.createElement('div');
+            flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+            flower.style.position = 'absolute';
+            flower.style.left = Math.random() * 100 + '%';
+            flower.style.top = '-20px';
+            flower.style.fontSize = (Math.random() * 12 + 14) + 'px';
+            flower.style.animation = `flowerFall ${Math.random() * 2.5 + 2}s linear forwards`;
+            container.appendChild(flower);
+            setTimeout(() => flower.remove(), 4500);
+        }
+    }
+
+    function triggerAppointmentFlowerRain() {
+        const container = document.getElementById('appointmentFlowerContainer');
+        const flowers = ['🌸', '🌸', '✨', '💮', '🌹', '🦷'];
+        for (let i = 0; i < 50; i++) {
+            let flower = document.createElement('div');
+            flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+            flower.style.position = 'absolute';
+            flower.style.left = Math.random() * 100 + '%';
+            flower.style.top = '-20px';
+            flower.style.fontSize = (Math.random() * 15 + 15) + 'px';
+            flower.style.animation = `appFlowerFall ${Math.random() * 3 + 2}s linear forwards`;
+            container.appendChild(flower);
+            setTimeout(() => flower.remove(), 5000);
+        }
+    }
+    </script>
 </body>
 
 </html>
