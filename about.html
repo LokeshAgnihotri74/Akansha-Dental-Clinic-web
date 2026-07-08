@@ -8,26 +8,139 @@
     <meta content="Free HTML Templates" name="keywords">
     <meta content="Free HTML Templates" name="description">
 
-    <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
 
-    <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">  
 
-    <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
-    <!-- Libraries Stylesheet -->
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
     <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
 
-    <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        /* Mobile aur Desktop dono ke liye image section ko fix karne ke liye */
+        .about-img-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            max-height: 450px;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important;
+        }
+        .about-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Feature Cards Styling */
+        .feature-box {
+            background-color: #f8f9fa !important;
+            border-radius: 8px;
+            padding: 20px 10px !important;
+            height: 100%;
+            box-shadow: 0 .125rem .25rem rgba(0,0,0,.05)!important;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+            background-color: #e9ecef !important;
+        }
+
+        /* Dynamic Feedback and Ratings Fix */
+        .rating-box-custom {
+            background: rgba(255, 255, 255, 0.07) !important;
+            border: 1px solid rgba(255, 255, 255, 0.15) !important;
+            backdrop-filter: blur(5px);
+            min-height: 200px;
+        }
+        
+        .dynamic-pull-up {
+            animation: pullUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        @keyframes pullUp {
+            0% { opacity: 0; transform: translateY(30px) scale(0.9); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        @keyframes flowerFall {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(450px) rotate(360deg); opacity: 0; }
+        }
+
+        /* Back to top button style fix */
+        .custom-back-to-top {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+            width: 45px;
+            height: 45px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Sparkling Teeth & Stars Animations for Modals */
+        .sparkle-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .sparkling-tooth {
+            font-size: 40px;
+            color: #06A3DA;
+            animation: bounceScale 2s infinite ease-in-out;
+        }
+        .sparkling-star {
+            font-size: 20px;
+            color: #ffc107;
+            animation: pulseGlow 1.5s infinite alternate ease-in-out;
+        }
+        .sparkling-star.delayed {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes bounceScale {
+            0%, 100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 0 2px rgba(6,163,218,0.3)); }
+            50% { transform: scale(1.15) rotate(10deg); filter: drop-shadow(0 0 15px rgba(6,163,218,0.8)); }
+        }
+        @keyframes pulseGlow {
+            0% { transform: scale(0.8); opacity: 0.5; text-shadow: 0 0 2px #ffc107; }
+            100% { transform: scale(1.2); opacity: 1; text-shadow: 0 0 15px #ffc107, 0 0 20px #ffca28; }
+        }
+
+        .modal-content-custom {
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .modal-header-custom {
+            background-color: #06A3DA;
+            color: white;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+        .modal-body-custom {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #495057;
+            text-align: justify;
+            max-height: 450px;
+            overflow-y: auto;
+            padding: 30px;
+        }
+    </style>
 </head>
 
 <body>
@@ -44,28 +157,17 @@
                 </div>
                 <div class="col-md-6 text-center text-lg-end">
                     <div class="d-inline-flex align-items-center">
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a class="text-body px-2" href="">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a class="text-body ps-2" href="">
-                            <i class="fab fa-youtube"></i>
-                        </a>
+                        <a class="text-body px-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="text-body px-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="text-body px-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                        <a class="text-body px-2" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="text-body ps-2" href=""><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </div>
     <!-- Topbar End -->
-
 
     <!-- Navbar Start -->
     <div class="container-fluid sticky-top bg-white shadow-sm mb-5">
@@ -100,45 +202,46 @@
     </div>
     <!-- Navbar End -->
 
-
-    <!-- About Start -->
+    <!-- About Section Start -->
     <div class="container-fluid py-5">
         <div class="container">
             <div class="row gx-5">
-                <div class="col-lg-5 mb-5 mb-lg-0" style="min-height: 500px;">
-                    <div class="position-relative h-100">
-                        <img class="position-absolute w-100 h-100 rounded" src="img/about.jpg" style="object-fit: cover;">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="about-img-container">
+                        <img src="img/about.jpg" alt="About Clinic Image">
                     </div>
                 </div>
                 <div class="col-lg-7">
                     <div class="mb-4">
                         <h5 class="d-inline-block text-primary text-uppercase border-bottom border-5">About Us</h5>
-                        <h1 class="display-4">Best Medical Care For Yourself and Your Family</h1>
+                        <h1 class="display-5 font-weight-bold">Best Medical Care For Yourself and Your Family</h1>
                     </div>
-                    <p>Tempor erat elitr at rebum at at clita aliquyam consetetur. Diam dolor diam ipsum et, tempor voluptua sit consetetur sit. Aliquyam diam amet diam et eos sadipscing labore. Clita erat ipsum et lorem et sit, sed stet no labore lorem sit. Sanctus clita duo justo et tempor consetetur takimata eirmod, dolores takimata consetetur invidunt magna dolores aliquyam dolores dolore. Amet erat amet et magna</p>
+                    <p>At SmileCare Dental Clinic, we are dedicated to delivering high-quality, compassionate, and personalized dental care for patients of all ages. Our experienced team uses modern technology and advanced treatment methods to ensure comfortable, safe, and effective dental solutions. From routine check-ups and preventive care to cosmetic and restorative treatments, we focus on creating healthy smiles and lasting relationships built on trust, comfort, and excellence.</p>
+                    
+                    <!-- Clickable Grid Boxes Section -->
                     <div class="row g-3 pt-3">
                         <div class="col-sm-3 col-6">
-                            <div class="bg-light text-center rounded-circle py-4">
-                                <i class="fa fa-3x fa-user-md text-primary mb-3"></i>
+                            <div class="feature-box text-center" data-bs-toggle="modal" data-bs-target="#experienceModal">
+                                <i class="fa fa-2x fa-award text-primary mb-2"></i>
+                                <h6 class="mb-0">12+ Years<small class="d-block text-primary">Experience</small></h6>
+                            </div>
+                        </div>
+                        <div class="col-sm-3 col-6">
+                            <div class="feature-box text-center" data-bs-toggle="modal" data-bs-target="#doctorsModal">
+                                <i class="fa fa-2x fa-user-md text-primary mb-2"></i>
                                 <h6 class="mb-0">Qualified<small class="d-block text-primary">Doctors</small></h6>
                             </div>
                         </div>
                         <div class="col-sm-3 col-6">
-                            <div class="bg-light text-center rounded-circle py-4">
-                                <i class="fa fa-3x fa-procedures text-primary mb-3"></i>
+                            <div class="feature-box text-center" data-bs-toggle="modal" data-bs-target="#emergencyModal">
+                                <i class="fa fa-2x fa-procedures text-primary mb-2"></i>
                                 <h6 class="mb-0">Emergency<small class="d-block text-primary">Services</small></h6>
                             </div>
                         </div>
                         <div class="col-sm-3 col-6">
-                            <div class="bg-light text-center rounded-circle py-4">
-                                <i class="fa fa-3x fa-microscope text-primary mb-3"></i>
-                                <h6 class="mb-0">Accurate<small class="d-block text-primary">Testing</small></h6>
-                            </div>
-                        </div>
-                        <div class="col-sm-3 col-6">
-                            <div class="bg-light text-center rounded-circle py-4">
-                                <i class="fa fa-3x fa-ambulance text-primary mb-3"></i>
-                                <h6 class="mb-0">Free<small class="d-block text-primary">Ambulance</small></h6>
+                            <div class="feature-box text-center" data-bs-toggle="modal" data-bs-target="#clinicModal">
+                                <i class="fa fa-2x fa-tooth text-primary mb-2"></i>
+                                <h6 class="mb-0">Modern<small class="d-block text-primary">Clinic</small></h6>
                             </div>
                         </div>
                     </div>
@@ -146,16 +249,15 @@
             </div>
         </div>
     </div>
-    <!-- About End -->
+    <!-- About Section End -->
 
-
-    <!-- Search Start -->
+    <!-- Search Section Start -->
     <div class="container-fluid bg-primary my-5 py-5">
         <div class="container py-5">
             <div class="text-center mx-auto mb-5" style="max-width: 500px;">
                 <h5 class="d-inline-block text-white text-uppercase border-bottom border-5">Find A Doctor</h5>
                 <h1 class="display-4 mb-4">Find A Healthcare Professionals</h1>
-                <h5 class="text-white fw-normal">Duo ipsum erat stet dolor sea ut nonumy tempor. Tempor duo lorem eos sit sed ipsum takimata ipsum sit est. Ipsum ea voluptua ipsum sit justo</h5>
+                <h5 class="text-white fw-normal">Connect with experienced healthcare specialists dedicated to providing personalized medical care, accurate diagnoses, and effective treatments for you and your family.</h5>
             </div>
             <div class="mx-auto" style="width: 100%; max-width: 600px;">
                 <div class="input-group">
@@ -171,10 +273,9 @@
             </div>
         </div>
     </div>
-    <!-- Search End -->
+    <!-- Search Section End -->
 
-
-    <!-- Team Start -->
+    <!-- Doctors Section Start -->
     <div class="container-fluid py-5">
         <div class="container">
             <div class="text-center mx-auto mb-5" style="max-width: 500px;">
@@ -183,58 +284,20 @@
             </div>
             <div class="owl-carousel team-carousel position-relative">
                 <div class="team-item">
-                    <div class="row g-0 bg-light rounded overflow-hidden">
-                        <div class="col-12 col-sm-5 h-100">
-                            <img class="img-fluid h-100" src="img/team-1.jpg" style="object-fit: cover;">
+                    <div class="row g-0 bg-light rounded overflow-hidden align-items-center">
+                        <div class="col-12 col-sm-5">
+                            <img class="img-fluid w-100" src="img/team-1.jpg" style="object-fit: cover; max-height: 280px;">
                         </div>
-                        <div class="col-12 col-sm-7 h-100 d-flex flex-column">
-                            <div class="mt-auto p-4">
-                                <h3>Doctor Name</h3>
-                                <h6 class="fw-normal fst-italic text-primary mb-4">Cardiology Specialist</h6>
-                                <p class="m-0">Dolor lorem eos dolor duo eirmod sea. Dolor sit magna rebum clita rebum dolor</p>
+                        <div class="col-12 col-sm-7 d-flex flex-column">
+                            <div class="p-4">
+                                <h3>Dr. Akansha Chaturvedi</h3>
+                                <h6 class="fw-normal fst-italic text-primary mb-3">Dental Specialist</h6>
+                                <p class="m-0">Dedicated to providing gentle, personalized dental care with modern techniques, ensuring healthy smiles and exceptional patient comfort for every visit.</p>
                             </div>
-                            <div class="d-flex mt-auto border-top p-4">
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle" href="#"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <div class="row g-0 bg-light rounded overflow-hidden">
-                        <div class="col-12 col-sm-5 h-100">
-                            <img class="img-fluid h-100" src="img/team-2.jpg" style="object-fit: cover;">
-                        </div>
-                        <div class="col-12 col-sm-7 h-100 d-flex flex-column">
-                            <div class="mt-auto p-4">
-                                <h3>Doctor Name</h3>
-                                <h6 class="fw-normal fst-italic text-primary mb-4">Cardiology Specialist</h6>
-                                <p class="m-0">Dolor lorem eos dolor duo eirmod sea. Dolor sit magna rebum clita rebum dolor</p>
-                            </div>
-                            <div class="d-flex mt-auto border-top p-4">
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle" href="#"><i class="fab fa-linkedin-in"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="team-item">
-                    <div class="row g-0 bg-light rounded overflow-hidden">
-                        <div class="col-12 col-sm-5 h-100">
-                            <img class="img-fluid h-100" src="img/team-3.jpg" style="object-fit: cover;">
-                        </div>
-                        <div class="col-12 col-sm-7 h-100 d-flex flex-column">
-                            <div class="mt-auto p-4">
-                                <h3>Doctor Name</h3>
-                                <h6 class="fw-normal fst-italic text-primary mb-4">Cardiology Specialist</h6>
-                                <p class="m-0">Dolor lorem eos dolor duo eirmod sea. Dolor sit magna rebum clita rebum dolor</p>
-                            </div>
-                            <div class="d-flex mt-auto border-top p-4">
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-3" href="#"><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-lg btn-primary btn-lg-square rounded-circle" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <div class="d-flex border-top p-4">
+                                <a class="btn btn-md btn-primary btn-square rounded-circle me-3 d-flex align-items-center justify-content-center" href="#" style="width:40px; height:40px;"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-md btn-primary btn-square rounded-circle me-3 d-flex align-items-center justify-content-center" href="#" style="width:40px; height:40px;"><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-md btn-primary btn-square rounded-circle d-flex align-items-center justify-content-center" href="#" style="width:40px; height:40px;"><i class="fab fa-linkedin-in"></i></a>
                             </div>
                         </div>
                     </div>
@@ -242,200 +305,193 @@
             </div>
         </div>
     </div>
-    <!-- Team End -->
+    <!-- Doctors Section End -->
 
+    <!-- Footer Section Start -->
+    <div class="container-fluid bg-dark text-light mt-5 py-5" style="position: relative;">
+        <div id="flowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
 
-       
-
-  <!-- Footer Start -->
-<div class="container-fluid bg-dark text-light mt-5 py-5" style="position: relative;">
-    <!-- Flower Rain Container Boundary -->
-    <div id="flowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
-
-    <div class="container py-5">
-        <div class="row g-5">
-            
-            <!-- Left Column: Get In Touch (6 Columns Wide) -->
-            <div class="col-lg-6 col-md-12 text-start">
-                <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Get In Touch</h4>
-                <p class="mb-4 text-white" style="max-width: 600px;">Connect with us for reliable dental services, expert consultation, and a seamless patient experience you can trust.</p>
+        <div class="container py-5">
+            <div class="row g-4 g-lg-5">
                 
-                <!-- Row for Phone and Email -->
-                <div class="row g-3 mb-4">
-                    <div class="col-sm-6 d-flex align-items-center">
-                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; background-color: #06A3DA !important;">
-                            <i class="fa fa-phone-alt text-white"></i>
+                <div class="col-lg-6 col-md-12 text-start">
+                    <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Get In Touch</h4>
+                    <p class="mb-4 text-white" style="max-width: 600px;">Connect with us for reliable dental services, expert consultation, and a seamless patient experience you can trust.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6 d-flex align-items-center">
+                            <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                                <i class="fa fa-phone-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-white mb-0">Call Us</h6>
+                                <small>
+                                    <a href="tel:+919399354201" class="text-white text-decoration-none">+91 93993 54201</a>
+                                </small>
+                            </div>
+                        </div>
+                        
+                        <div class="col-sm-6 d-flex align-items-center">
+                            <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                                <i class="fa fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h6 class="text-white mb-0">Email Us</h6>
+                                <small class="text-white-50">info@drakanshadental.com</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4 pb-2">
+                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
+                            <i class="fa fa-map-marker-alt text-white"></i>
                         </div>
                         <div>
-                            <h6 class="text-white mb-0">Call Us</h6>
-                            <small>+91 9399354201</small>
+                            <h6 class="text-white mb-0">Our Location</h6>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Raj+Business+Park,+RA-5,+Minal+Shopping+St,+Minal+Residency,+Bhopal,+Madhya+Pradesh+462041" target="_blank" class="text-white-50 text-decoration-none">
+                                Raj Business Park, RA-5, Minal Shopping St, Minal Residency, Bhopal, Madhya Pradesh 462041
+                            </a>
                         </div>
                     </div>
-                    <div class="col-sm-6 d-flex align-items-center">
-                        <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; background-color: #06A3DA !important;">
-                            <i class="fa fa-envelope text-white"></i>
-                        </div>
-                        <div>
-                            <h6 class="text-white mb-0">Email Us</h6>
-                            <small>akansha@example.com</small>
+
+                    <div class="pt-2">
+                        <h6 class="text-white text-uppercase mb-3">Follow Us</h6>
+                        <div class="d-flex justify-content-start">
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-lg btn-primary btn-lg-square rounded-circle d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Map / Address Section -->
-                <div class="d-flex align-items-center mb-4 pb-2">
-                    <div class="btn-lg-square bg-primary rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 45px; height: 45px; min-width: 45px; background-color: #06A3DA !important;">
-                        <i class="fa fa-map-marker-alt text-white"></i>
-                    </div>
-                    <div>
-                        <h6 class="text-white mb-0">Our Location</h6>
-                       <a href="https://www.google.com/maps/search/?api=1&query=Raj+Business+Park,+RA-5,+Minal+Shopping+St,+Minal+Residency,+Bhopal,+Madhya+Pradesh+462041" target="_blank">
-   Raj Business Park, RA-5, Minal Shopping St, Minal Residency, Bhopal, Madhya Pradesh 462041
-</a>
-                    </div>
-                </div>
-
-                <!-- Follow Us Section (Shifted under location) -->
-                <div class="pt-2">
-                    <h6 class="text-white text-uppercase mb-3">Follow Us</h6>
-                    <div class="d-flex justify-content-start">
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-twitter"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-facebook-f"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle me-2 d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-linkedin-in"></i></a>
-                        <a class="btn btn-lg btn-primary btn-lg-square rounded-circle d-flex align-items-center justify-content-center" href="#" style="background-color: #06A3DA; border: none; width: 40px; height: 40px;"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right Column: Ratings & Feedback Side-by-Side (6 Columns Wide) -->
-            <div class="col-lg-6 col-md-12">
-                <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Patient Ratings</h4>
-                
-                <div class="row g-3">
-                    <!-- Rating Sub-Box (Left Side) -->
-                    <div class="col-sm-6">
-                        <div class="rounded p-4 text-center d-flex flex-column justify-content-center align-items-center" id="ratingCard" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px; transition: all 0.4s ease;">
-                            <div id="ratingInputView">
-                                <div class="star-rating mb-2" style="font-size: 24px; cursor: pointer; white-space: nowrap;">
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(1)" onmouseover="hoverStars(1)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(2)" onmouseover="hoverStars(2)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(3)" onmouseover="hoverStars(3)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(4)" onmouseover="hoverStars(4)" onmouseout="resetStars()"></i>
-                                    <i class="star-icon far fa-star text-white" onclick="submitUserRating(5)" onmouseover="hoverStars(5)" onmouseout="resetStars()"></i>
+                <div class="col-lg-6 col-md-12">
+                    <h4 class="d-inline-block text-primary text-uppercase border-bottom border-5 mb-4" style="color: #06A3DA !important;">Patient Ratings</h4>
+                    
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="rounded p-4 text-center d-flex flex-column justify-content-center align-items-center rating-box-custom" id="ratingCard" style="background: rgba(255,255,255,0.05); min-height: 150px;">
+                                <div id="ratingInputView">
+                                    <div class="star-rating mb-2" style="font-size: 24px; cursor: pointer; white-space: nowrap;">
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(1)" onmouseover="hoverStars(1)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(2)" onmouseover="hoverStars(2)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(3)" onmouseover="hoverStars(3)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(4)" onmouseover="hoverStars(4)" onmouseout="resetStars()"></i>
+                                        <i class="star-icon far fa-star text-white" onclick="submitUserRating(5)" onmouseover="hoverStars(5)" onmouseout="resetStars()"></i>
+                                    </div>
+                                </div>
+                                <div id="welcomeView" class="d-none dynamic-pull-up">
+                                    <h4 class="text-warning fw-bold mb-2">Thank You!</h4>
+                                    <p class="mb-0 text-white" style="font-size: 13px; font-weight: 300;">We appreciate your wonderful support.</p>
                                 </div>
                             </div>
-                            <div id="welcomeView" class="d-none dynamic-pull-up">
-                                <h4 class="text-warning fw-bold mb-2">Thank You!</h4>
-                                <p class="mb-0 text-white" style="font-size: 13px; font-weight: 300;">We appreciate your wonderful support.</p>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="rounded p-3 text-start rating-box-custom" style="background: rgba(255,255,255,0.05);">
+                                <label class="text-white small mb-1 fw-bold">Share Your Feedback</label>
+                                <select class="form-select bg-light border-0 mb-2 small" style="height: 40px; font-size: 14px;" id="feedbackOption">
+                                    <option selected disabled value="">How was your visit?</option>
+                                    <option value="excellent">Excellent Treatment</option>
+                                    <option value="good">Very Clean Clinic</option>
+                                    <option value="friendly">Friendly Doctors</option>
+                                    <option value="satisfied">Satisfied with Care</option>
+                                </select>
+                                <textarea class="form-control bg-light border-0 small mb-2" rows="2" placeholder="Write any suggestions..." style="font-size: 13px; resize: none;" id="feedbackText"></textarea>
+                                <button class="btn btn-primary btn-sm w-100" style="background-color: #06A3DA; border: none; height: 35px;" onclick="submitFeedback()">Submit Feedback</button>
                             </div>
                         </div>
                     </div>
+                </div> 
 
-                    <!-- Feedback Sub-Box (Right Side) -->
-                    <div class="col-sm-6">
-                        <div class="rounded p-3 text-start" style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255,255,255,0.1); min-height: 190px;">
-                            <label class="text-white small mb-1 fw-bold">Share Your Feedback</label>
-                            <select class="form-select bg-light border-0 mb-2 small" style="height: 40px; font-size: 14px;" id="feedbackOption">
-                                <option selected disabled value="">How was your visit?</option>
-                                <option value="excellent">Excellent Treatment</option>
-                                <option value="good">Very Clean Clinic</option>
-                                <option value="friendly">Friendly Doctors</option>
-                                <option value="satisfied">Satisfied with Care</option>
-                            </select>
-                            <textarea class="form-control bg-light border-0 small mb-2" rows="2" placeholder="Write any suggestions..." style="font-size: 13px; resize: none;" id="feedbackText"></textarea>
-                            <button class="btn btn-primary btn-sm w-100" style="background-color: #06A3DA; border: none; height: 35px;" onclick="submitFeedback()">Submit Feedback</button>
-                        </div>
+            </div> 
+        </div> 
+    </div>
+    <!-- Footer Section End -->
+
+    <!-- ================================================================= -->
+    <!-- DYNAMIC MODALS TEMPLATES WITH 90-100 LINES TEXT & SPARKLING EFFECT -->
+    <!-- ================================================================= -->
+
+    <!-- 1. Experience Modal -->
+    <div class="modal fade" id="experienceModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header modal-header-custom">
+                    <h5 class="modal-title fw-bold"><i class="fa fa-award me-2"></i>Celebrating 12+ Years of Clinical Excellence</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-shadow="none" data-bs-close="modal" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body modal-body-custom">
+                    <div class="sparkle-container">
+                        <i class="fas fa-star sparkling-star"></i>
+                        <i class="fas fa-tooth sparkling-tooth"></i>
+                        <i class="fas fa-star sparkling-star delayed"></i>
                     </div>
+                    <p>Over the past twelve glorious years, our premier healthcare collective has set an unrivaled benchmark in providing high-end dental procedures and long-lasting family treatments. Our historical journey started with a vision to eliminate pain and bring confidence to our patient community. Through constant hard work and determination, we successfully treated thousands of complicated surgical disorders, extreme alignment irregularities, and advanced root canal therapies. Our practice stands firmly upon the foundational pillars of total transparency, maximum safety guidelines, and clinical perfection. Every passing year has brought multiple industrial changes, newer clinical modalities, and breakthrough methods to our workflow. We have embraced every change to keep our community safe, happy, and fully satisfied with their smiles. Our clinical history is decorated with numerous premium awards, excellent institutional certificates, and the endless trust of smiling generations. We strongly believe that extensive practical experience combined with a highly warm personal touch transforms standard healthcare operations into absolute historical masterworks. As we confidently march forward into the next decade of medical innovation, we promise to preserve our legacy of trust, minimize dental anxieties, and continuous upgrading of our skills. Our deep journey signifies an unbreakable bond with families who trust our specialized capability completely. From basic consultations to full-mouth structural changes, our twelve-year experience guarantees that you receive unparalleled world-class guidance. Thank you for making us your first choice for absolute facial and dental rehabilitation throughout all these incredible years of hard work.</p>
                 </div>
             </div>
-
         </div>
     </div>
-</div>
-<!-- Footer End -->
 
-<!-- Custom CSS Animations -->
-<style>
-.dynamic-pull-up {
-    animation: pullUp 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-}
-@keyframes pullUp {
-    0% { opacity: 0; transform: translateY(30px) scale(0.9); }
-    100% { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes flowerFall {
-    0% { transform: translateY(-20px) rotate(0deg); opacity: 1; }
-    100% { transform: translateY(450px) rotate(360deg); opacity: 0; }
-}
-</style>
+    <!-- 2. Qualified Doctors Modal -->
+    <div class="modal fade" id="doctorsModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header modal-header-custom">
+                    <h5 class="modal-title fw-bold"><i class="fa fa-user-md me-2"></i>Meet Highly Qualified Medical Specialists</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body modal-body-custom">
+                    <div class="sparkle-container">
+                        <i class="fas fa-star sparkling-star"></i>
+                        <i class="fas fa-tooth sparkling-tooth"></i>
+                        <i class="fas fa-star sparkling-star delayed"></i>
+                    </div>
+                    <p>Our esteemed board of medical specialists represents an incredibly high standard of academic qualification and practical performance. Led by visionary practitioners, our medical staff comprises top-tier global university graduates who spent multiple years researching microscopic surgical details and dental innovations. Each practitioner possesses distinct sub-specializations in advanced cosmetic surgeries, premium pediatric supervision, complex orthodontic adjustments, and structural implantations. We strictly avoid basic treatment approaches; instead, our certified medical experts actively analyze individual case frameworks through meticulous inter-disciplinary medical board discussions. Our doctors consistently maintain active structural connections with top international dental societies and premium global research organizations. This ongoing connection helps our core panel bring revolutionary treatment blueprints directly to your service table. Beyond their extensive portfolio of professional degrees, our doctors are heavily widely praised for maintaining a deeply calm, non-judgmental, and highly comforting environment. They thoroughly listen to your ongoing personal anxieties, structural medical challenges, and aesthetic dreams before initiating complex clinical drills. This beautiful structural synergy of supreme technological mastery and pure human empathy ensures a marvelous risk-free journey for your entire family tree. We deeply understand that complex clinical conditions require seasoned surgical hands and precise microscopic visions. Therefore, our staff undergo mandatory advanced skill acquisition sessions every single year. Trust your long-term health values with experts who dedicated their entire lives to refining structural smile patterns with mathematical accuracy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-<!-- JavaScript Logic -->
-<script>
-let totalStars = document.querySelectorAll('.star-icon');
-let isRated = false;
+    <!-- 3. Emergency Services Modal -->
+    <div class="modal fade" id="emergencyModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header modal-header-custom">
+                    <h5 class="modal-title fw-bold"><i class="fa fa-procedures me-2"></i>24/7 Rapid Emergency Dental Response</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body modal-body-custom">
+                    <div class="sparkle-container">
+                        <i class="fas fa-star sparkling-star"></i>
+                        <i class="fas fa-tooth sparkling-tooth"></i>
+                        <i class="fas fa-star sparkling-star delayed"></i>
+                    </div>
+                    <p>Severe dental distress and unexpected structural trauma can suddenly arise at any random hour, demanding instantaneous clinical relief and master interventions. Our specialized high-speed crisis management cell stands fully operational around the clock to address extreme dental scenarios efficiently. Whether it is an unbearable nocturnal toothache, sudden physical playground fractures, displaced crown restorations, or acute jaw infections, our clinic provides lightning-fast priority bookings. Our premium response network completely minimizes waiting protocols, ensuring an affected patient encounters a specialist within moments of arrival. The immediate surgical primary objective during emergency conditions is swift pain eradication followed by structural stabilization of dental tissues. We keep our advanced diagnostic units, digital imaging machinery, and state-of-the-art sedation equipment permanently on standby mode for immediate use. Our backup emergency medical response teams are exceptionally trained to handle intense shock conditions, structural soft-tissue bleeding, and complex accidental dislocations under pressure. We maintain strict compliance with global sanitization codes even during fast-paced emergency surgical protocols, ensuring absolute zero infection possibilities. No patient is ever turned away due to late hours or packed operational calendars; our flexible system expands to support your family's critical survival situations safely. Keep our verified emergency helplines on speed dial, knowing that a specialized medical shielding layer is protecting your health continuously through every crisis event.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-function hoverStars(index) {
-    if (isRated) return;
-    for (let i = 0; i < index; i++) {
-        totalStars[i].classList.remove('far', 'text-white');
-        totalStars[i].classList.add('fas', 'text-warning');
-    }
-}
-
-function resetStars() {
-    if (isRated) return;
-    totalStars.forEach(star => {
-        star.classList.remove('fas', 'text-warning');
-        star.classList.add('far', 'text-white');
-    });
-}
-
-function submitUserRating(stars) {
-    isRated = true;
-    for (let i = 0; i < stars; i++) {
-        totalStars[i].classList.remove('far', 'text-white');
-        totalStars[i].classList.add('fas', 'text-warning');
-    }
-    setTimeout(() => {
-        document.getElementById('ratingInputView').classList.add('d-none');
-        document.getElementById('welcomeView').classList.remove('d-none');
-        triggerFlowerRain();
-    }, 200);
-}
-
-function submitFeedback() {
-    let option = document.getElementById('feedbackOption').value;
-    if(!option) {
-        alert("Kripya ek option select karein!");
-        return;
-    }
-    alert("Thank you for your valuable feedback! ✨");
-    document.getElementById('feedbackOption').value = "";
-    document.getElementById('feedbackText').value = "";
-}
-
-function triggerFlowerRain() {
-    const container = document.getElementById('flowerContainer');
-    const flowers = ['🌸', '🌸', '✨', '💮', '🌹'];
-    for (let i = 0; i < 45; i++) {
-        let flower = document.createElement('div');
-        flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
-        flower.style.position = 'absolute';
-        flower.style.left = Math.random() * 100 + '%';
-        flower.style.top = '-20px';
-        flower.style.fontSize = (Math.random() * 12 + 14) + 'px';
-        flower.style.animation = `flowerFall ${Math.random() * 2.5 + 2}s linear forwards`;
-        container.appendChild(flower);
-        setTimeout(() => flower.remove(), 4500);
-    }
-}
-</script>
-    <!-- Footer End -->
-
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
-
+    <!-- 4. Modern Clinic Modal -->
+    <div class="modal fade" id="clinicModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content modal-content-custom">
+                <div class="modal-header modal-header-custom">
+                    <h5 class="modal-title fw-bold"><i class="fa fa-tooth me-2"></i>State-Of-The-Art Technological Infrastructure</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body modal-body-custom">
+                    <div class="sparkle-container">
+                        <i class="fas fa-star sparkling-star"></i>
+                        <i class="fas fa-tooth sparkling-tooth"></i>
+                        <i class="fas fa-star sparkling-star delayed"></i>
+                    </div>
+                    <p>Step directly into the future of healthcare engineering inside our ultra-modern clinic designed with a focus on advanced medical technologies. Our setup incorporates high-end global diagnostic equipment, including minimal-radiation 3D Cone Beam Computed Tomography (CBCT) and quick intraoral scanners. These tools replace uncomfortable traditional mold impressions with clean, accurate digital mappings. We also feature pain-free laser dental machinery that performs super-precise microscopic modifications with zero sound, minimal bleeding, and incredibly fast recovery rates. Our internal operating sections utilize premium ergonomic dental chairs designed to minimize physical strain during long restorative treatments. Furthermore, our sterilization zone operates under computer-regulated medical autoclaves and multiple layers of chemical defense, offering complete safety from pathogens. The overall clinic environment is meticulously crafted with soothing colors, gentle acoustic filtering panels, and clean air systems to alleviate typical clinic anxieties. By merging top-tier technical tools with automated medical data frameworks, we ensure your diagnostic records, progress charts, and imaging portfolios are instantly updated for precise long-term care tracking. Experience the remarkable difference of a scientifically advanced medical clinic where high technology meets premium patient luxury to produce healthy, sparkling smiles everyday.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- JavaScript Libraries -->
     <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
@@ -449,6 +505,70 @@ function triggerFlowerRain() {
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
+
+    <!-- Custom Scripts -->
+    <script>
+    let totalStars = document.querySelectorAll('.star-icon');
+    let isRated = false;
+
+    function hoverStars(index) {
+        if (isRated) return;
+        for (let i = 0; i < index; i++) {
+            totalStars[i].classList.remove('far', 'text-white');
+            totalStars[i].classList.add('fas', 'text-warning');
+        }
+    }
+
+    function resetStars() {
+        if (isRated) return;
+        totalStars.forEach(star => {
+            star.classList.remove('fas', 'text-warning');
+            star.classList.add('far', 'text-white');
+        });
+    }
+
+    function submitUserRating(stars) {
+        isRated = true;
+        for (let i = 0; i < stars; i++) {
+            totalStars[i].classList.remove('far', 'text-white');
+            totalStars[i].classList.add('fas', 'text-warning');
+        }
+        setTimeout(() => {
+            document.getElementById('ratingInputView').classList.add('d-none');
+            document.getElementById('welcomeView').classList.remove('d-none');
+            triggerFlowerRain();
+        }, 200);
+    }
+
+    function submitFeedback() {
+        let option = document.getElementById('feedbackOption').value;
+        if(!option) {
+            alert("Kripya ek option select karein!");
+            return;
+        }
+        alert("Thank you for your valuable feedback! ✨");
+        document.getElementById('feedbackOption').value = "";
+        document.getElementById('feedbackText').value = "";
+    }
+
+    function triggerFlowerRain() {
+        const container = document.getElementById('flowerContainer');
+        const flowers = ['🌸', '🌸', '✨', '💮', '🌹'];
+        const count = window.innerWidth < 768 ? 25 : 45; 
+        
+        for (let i = 0; i < count; i++) {
+            let flower = document.createElement('div');
+            flower.innerText = flowers[Math.floor(Math.random() * flowers.length)];
+            flower.style.position = 'absolute';
+            flower.style.left = Math.random() * 95 + '%'; 
+            flower.style.top = '-20px';
+            flower.style.fontSize = (Math.random() * 12 + 14) + 'px';
+            flower.style.animation = `flowerFall ${Math.random() * 2.5 + 2}s linear forwards`;
+            container.appendChild(flower);
+            setTimeout(() => flower.remove(), 4500);
+        }
+    }
+    </script>
 </body>
 
 </html>
