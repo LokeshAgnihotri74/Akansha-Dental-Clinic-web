@@ -102,8 +102,7 @@
 
 
     <!-- Appointment Start -->
-    <div class="container-fluid py-5" style="position: relative; background-color: #13C5DD;">
-    <!-- Flower Rain Container for Appointment Section -->
+ <div class="container-fluid py-5" style="position: relative; background-color: #13C5DD;">
     <div id="appointmentFlowerContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; overflow: hidden; z-index: 999;"></div>
 
     <div class="container text-white py-5">
@@ -114,47 +113,46 @@
                 <p class="mb-4" style="font-size: 16px; font-weight: 300;">Your smile is one of your greatest assets, and protecting it shouldn't feel like a chore. We combine advanced, gentle dental techniques with a warm, personalized touch to safeguard your oral health and elevate your confidence. From routine preventive cleanings to transformative cosmetic care, our dedicated team ensures every visit is completely comfortable, highly effective, and entirely stress-free. Discover a modern approach to dentistry where your peace of mind is just as important as your treatment. Let us help you achieve and maintain a vibrant, healthy smile that you'll be proud to share with the world for life.</p>
             </div>
             
-            <!-- Right Column Form Wrapper -->
             <div class="col-lg-6">
                 <div class="bg-white text-center rounded p-5" id="appointmentCard" style="box-shadow: 0px 10px 30px rgba(0,0,0,0.1); min-height: 480px; display: flex; flex-direction: column; justify-content: center; transition: all 0.5s ease;">
                     
-                    <!-- Form Input Fields (Visible by Default) -->
                     <div id="appointmentFormView">
                         <h1 class="mb-4 text-dark fw-bold" style="font-size: 2.5rem;">Book An Appointment</h1>
-                        <form id="bookingForm" onsubmit="handleAppointmentSubmit(event)">
+                        
+                        <form id="bookingForm" action="bookAppointment" method="POST">
                             <div class="row g-3">
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="First Name" style="height: 55px;" required>
+                                    <input type="text" name="firstName" class="form-control bg-light border-0" placeholder="First Name" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Last Name" style="height: 55px;" required>
+                                    <input type="text" name="lastName" class="form-control bg-light border-0" placeholder="Last Name" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="tel" class="form-control bg-light border-0" placeholder="Your Phone" style="height: 55px;" required>
+                                    <input type="tel" name="phone" class="form-control bg-light border-0" placeholder="Your Phone" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="email" class="form-control bg-light border-0" placeholder="Your Email" style="height: 55px;" required>
+                                    <input type="email" name="email" class="form-control bg-light border-0" placeholder="Your Email" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Date" onfocus="(this.type='date')" onblur="(this.type='text')" style="height: 55px;" required>
+                                    <input type="text" name="date" class="form-control bg-light border-0" placeholder="Date" onfocus="(this.type='date')" onblur="(this.type='text')" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <select class="form-select bg-light border-0" style="height: 55px;" required>
+                                    <select name="checkupType" class="form-select bg-light border-0" style="height: 55px;" required>
                                         <option selected disabled value="">Choose Checkup Type</option>
-                                        <option value="1">Dental Checkup</option>
-                                        <option value="2">Teeth Whitening</option>
-                                        <option value="3">Root Canal Therapy</option>
+                                        <option value="Dental Checkup">Dental Checkup</option>
+                                        <option value="Teeth Whitening">Teeth Whitening</option>
+                                        <option value="Root Canal Therapy">Root Canal Therapy</option>
                                     </select>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <input type="text" class="form-control bg-light border-0" placeholder="Time" onfocus="(this.type='time')" onblur="(this.type='text')" style="height: 55px;" required>
+                                    <input type="text" name="time" class="form-control bg-light border-0" placeholder="Time" onfocus="(this.type='time')" onblur="(this.type='text')" style="height: 55px;" required>
                                 </div>
                                 <div class="col-12 col-sm-6">
-                                    <select class="form-select bg-light border-0" style="height: 55px;">
+                                    <select name="sourceInfo" class="form-select bg-light border-0" style="height: 55px;">
                                         <option selected disabled value="">How did you hear about us?</option>
-                                        <option value="1">Google</option>
-                                        <option value="2">Social Media</option>
-                                        <option value="3">Friend/Family</option>
+                                        <option value="Google">Google</option>
+                                        <option value="Social Media">Social Media</option>
+                                        <option value="Friend/Family">Friend/Family</option>
                                     </select>
                                 </div>
                                 <div class="col-12">
@@ -164,7 +162,6 @@
                         </form>
                     </div>
 
-                    <!-- Welcome Success Message View (Hidden by Default) -->
                     <div id="appointmentWelcomeView" class="d-none appointment-pull-up text-center">
                         <div class="mb-4">
                             <i class="fa fa-check-circle text-success" style="font-size: 70px;"></i>
